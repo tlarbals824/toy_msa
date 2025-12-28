@@ -1,11 +1,9 @@
-extra["springCloudVersion"] = "2024.0.0"
-
 dependencies {
-    implementation("org.springframework.cloud:spring-cloud-starter-netflix-eureka-server")
+    implementation(Libs.eurekaServer)
 }
 
 dependencyManagement {
     imports {
-        mavenBom("org.springframework.cloud:spring-cloud-dependencies:${property("springCloudVersion")}")
+        mavenBom(Libs.springCloudBom)
     }
 }
